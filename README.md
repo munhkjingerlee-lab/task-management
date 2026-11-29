@@ -10,6 +10,28 @@ Full-stack дадлагын даалгавар: **ReactJS + NestJS + MySQL + JWT
 | Auth | JWT, bcrypt (bcryptjs), role guard, resource-level authorization |
 | Validation | class-validator, class-transformer |
 
+
+
+## Дэлгэцийн зургууд
+
+### Нэвтрэх
+![Нэвтрэх](screenshots/login.png)
+
+### Тойм
+![Тойм](screenshots/dashboard.png)
+
+### Миний даалгавар
+![Миний даалгавар](screenshots/tasks.png)
+
+### Шинэ даалгавар
+![Шинэ даалгавар](screenshots/new-task.png)
+
+### Хэрэглэгчид (зөвхөн ADMIN)
+![Хэрэглэгчид](screenshots/users.png)
+
+### Swagger API
+![Swagger](screenshots/swagger.png)
+
 ## 1. Урьдчилсан шаардлага
 
 - **Node.js 18+** (`node -v`)
